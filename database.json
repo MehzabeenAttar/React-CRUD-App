@@ -1,0 +1,40 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Mehazz",
+      "email": "Mehaz@gmail.com",
+      "contact": 1234567899
+    },
+    {
+      "id": "2",
+      "name": "abc",
+      "email": "yed@gmail.com",
+      "contact": 1234567899
+    },
+    {
+      "id": "ef45",
+      "name": "jkkk",
+      "email": "sdd@gamil.com",
+      "contact": "1234567890"
+    },
+    {
+      "id": "daf5",
+      "name": "sdsd",
+      "email": "pqr@gmail.comsdsdsdssd",
+      "contact": "9876543211"
+    },
+    {
+      "id": "242e",
+      "name": "zxs",
+      "email": "sdss@gmail.com",
+      "contact": "12345788998"
+    },
+    {
+      "id": "3eed",
+      "name": "sdsd",
+      "email": "sssd@gmail.comsdsdsdssd",
+      "contact": "8433824252"
+    }
+  ]
+}
